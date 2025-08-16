@@ -1,0 +1,244 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>محمد للتصميمات | معرض أعمال قابلة للبيع</title>
+  <meta name="description" content="معرض تصميمات حديثة قابلة للبيع – مواقع، شعارات، قوالب واجهات – تواصل معنا للشراء والتخصيص." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f172a; /* slate-900 */
+      --card:#111827; /* gray-900 */
+      --muted:#94a3b8; /* slate-400 */
+      --text:#e5e7eb; /* gray-200 */
+      --accent:#22d3ee; /* cyan-400 */
+      --accent-2:#38bdf8; /* sky-400 */
+      --ring: rgba(34,211,238,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;background:radial-gradient(1200px 800px at 100% -10%, rgba(56,189,248,.12), transparent 60%),
+      radial-gradient(1200px 800px at -10% 120%, rgba(34,211,238,.12), transparent 60%), var(--bg);
+      color:var(--text);font-family:"Cairo", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height:1.6;
+    }
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin-inline:auto;padding:20px}
+    header{position:sticky;top:0;background:rgba(15,23,42,.7);backdrop-filter:saturate(180%) blur(10px); z-index:50; border-bottom:1px solid rgba(148,163,184,.12)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px}
+    .brand{font-weight:800;font-size:20px;letter-spacing:.5px}
+    .brand span{color:var(--accent)}
+    .nav a.btn{padding:10px 16px;border:1px solid rgba(148,163,184,.25);border-radius:14px; transition:.2s;}
+    .nav a.btn:hover{border-color:var(--accent); box-shadow:0 0 0 6px var(--ring)}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:60px 20px}
+    .hero h1{font-size:40px;margin:0 0 14px}
+    .hero p{color:var(--muted);margin:0 0 22px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .btn-primary{background:linear-gradient(135deg, var(--accent), var(--accent-2)); color:#05202a; font-weight:800; padding:12px 18px; border-radius:14px; box-shadow:0 8px 30px rgba(56,189,248,.25);}
+    .btn-ghost{border:1px solid rgba(148,163,184,.25); border-radius:14px; padding:12px 18px}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01)); border:1px solid rgba(148,163,184,.12); border-radius:18px; padding:20px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01)); border:1px solid rgba(148,163,184,.12); border-radius:18px; overflow:hidden; transition:.25s;}
+    .card:hover{transform:translateY(-4px)}
+    .thumb{aspect-ratio: 16/10; background: #0b1220; display:grid; place-items:center; font-weight:800; letter-spacing:.5px; color:#9bdff0}
+    .card-body{padding:14px 16px}
+    .badge{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(34,211,238,.15);color:var(--accent); font-weight:700; font-size:12px}
+    .row{display:flex;gap:10px;align-items:center;justify-content:space-between}
+    .price{font-weight:800}
+    .muted{color:var(--muted)}
+    .ads-note{margin-top:22px; font-size:13px; color:var(--muted)}
+    .ads-banner{display:block;margin-top:10px;padding:12px;border:1px dashed rgba(56,189,248,.35);border-radius:14px;text-align:center;background:rgba(2,132,199,.05)}
+    .ads-banner:hover{box-shadow:0 0 0 6px var(--ring)}
+    .section{padding:50px 20px}
+    .section h2{margin:0 0 10px; font-size:28px}
+    .footer{padding:30px 20px;border-top:1px solid rgba(148,163,184,.12); color:var(--muted); font-size:14px}
+    .legal a{color:var(--accent)}
+    .contact-box{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01)); border:1px solid rgba(148,163,184,.12); border-radius:18px; padding:16px}
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr; padding-top:30px}
+      .grid{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width: 600px){
+      .grid{grid-template-columns:1fr}
+      .hero h1{font-size:30px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav container">
+      <div class="brand">محمد <span>Designs</span></div>
+      <nav style="display:flex; gap:8px; align-items:center">
+        <a class="btn" href="#portfolio">الأعمال</a>
+        <a class="btn" href="#pricing">الأسعار</a>
+        <a class="btn" href="#contact">تواصل</a>
+      </nav>
+    </div>
+  </header>  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>تصميمات مواقع حديثة <br> قابلة للبيع والتخصيص</h1>
+        <p>قوالب سريعة وآمنة ومحسّنة للسيو. اختر قالبك الآن، وسأخصصه لاسم نشاطك، ألوانك، ومحتواك خلال وقت قصير.</p>
+        <div class="cta">
+          <a class="btn-primary" href="#portfolio">تصفّح المعرض</a>
+          <a class="btn-ghost" href="#contact">اطلب تصميمًا مخصصًا</a>
+        </div>
+        <p class="ads-note">دعم مجاني للموقع عبر رابط غير مزعج: 
+          <!-- ⚠️ ضع هنا رابط Adsterra Direct Link النشط لديك (مثال: https://www.profitableratecpm.com/xxx?key=yyyy) -->
+          <a class="ads-banner" id="supportLink" href="#" rel="nofollow noopener" target="_blank">اضغط هنا لدعم محمد Designs</a>
+        </p>
+      </div>
+      <div class="hero-card">
+        <div class="row" style="margin-bottom:10px">
+          <span class="badge">آمن وموثوق</span>
+          <span class="muted">HTTPS + سياسة خصوصية</span>
+        </div>
+        <ul class="muted" style="margin:0 0 8px 0; padding:0 0 0 18px">
+          <li>كود نظيف بدون إعادة توجيه قسرية أو نوافذ منبثقة.</li>
+          <li>مكان واحد فقط لاختصار/ربط الإعلانات (اختياري).</li>
+          <li>هيكل جاهز للمتجر أو الدفع لاحقًا.</li>
+        </ul>
+        <small class="muted">ملاحظة: إذا كان مانع الإعلانات مفعّلًا لن تظهر أي إعلانات.</small>
+      </div>
+    </section><section id="portfolio" class="section">
+  <h2>المعرض</h2>
+  <p class="muted">نماذج قابلة للبيع – السعر يشمل تخصيص الألوان والشعار والمحتوى الأساسي.</p>
+  <div class="grid" style="margin-top:14px">
+    <!-- بطاقة تصميم 1 -->
+    <article class="card">
+      <div class="thumb">Landing – SaaS</div>
+      <div class="card-body">
+        <div class="row">
+          <strong>قالب صفحة هبوط SaaS</strong>
+          <span class="badge">HTML/CSS</span>
+        </div>
+        <p class="muted">صفحة هبوط عصرية للشركات أو التطبيقات.</p>
+        <div class="row">
+          <span class="price">$39</span>
+          <a class="btn-ghost" href="#contact">اشتري الآن</a>
+        </div>
+      </div>
+    </article>
+    
+    <!-- بطاقة تصميم 2 -->
+    <article class="card">
+      <div class="thumb">Portfolio – Agency</div>
+      <div class="card-body">
+        <div class="row">
+          <strong>موقع وكالة/محفظة أعمال</strong>
+          <span class="badge">HTML/CSS/JS</span>
+        </div>
+        <p class="muted">عرض أعمال مع قسم شهادات عملاء.</p>
+        <div class="row">
+          <span class="price">$59</span>
+          <a class="btn-ghost" href="#contact">اشتري الآن</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- بطاقة تصميم 3 -->
+    <article class="card">
+      <div class="thumb">Shop – Minimal</div>
+      <div class="card-body">
+        <div class="row">
+          <strong>متجر بسيط للتنزيلات</strong>
+          <span class="badge">Static</span>
+        </div>
+        <p class="muted">لبيع ملفات تصميم/قوالب قابلة للتنزيل.</p>
+        <div class="row">
+          <span class="price">$79</span>
+          <a class="btn-ghost" href="#contact">اشتري الآن</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="pricing" class="section">
+  <h2>الباقات</h2>
+  <div class="grid" style="margin-top:14px">
+    <div class="card">
+      <div class="card-body">
+        <h3>أساسي</h3>
+        <p class="muted">صفحة واحدة + تخصيص ألوان وشعار + رفع على الاستضافة.</p>
+        <div class="row"><span class="price">$49</span><a class="btn-ghost" href="#contact">ابدأ</a></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body">
+        <h3>احترافي</h3>
+        <p class="muted">3 صفحات + تحسين سرعة + نموذج تواصل.</p>
+        <div class="row"><span class="price">$99</span><a class="btn-ghost" href="#contact">ابدأ</a></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body">
+        <h3>شركة</h3>
+        <p class="muted">حتى 7 صفحات + صفحات قانونية + تحسين SEO.</p>
+        <div class="row"><span class="price">$199</span><a class="btn-ghost" href="#contact">ابدأ</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>تواصل معي</h2>
+  <div class="contact-box">
+    <p>لطلب شراء قالب أو تصميم مخصص:</p>
+    <ul class="muted" style="margin:0 0 12px 0; padding:0 0 0 18px">
+      <li>واتساب: <a href="https://wa.me/XXXXXXXXXXX" target="_blank" rel="noopener">اضغط للتواصل</a></li>
+      <li>بريد: <a href="mailto:yourmail@example.com">enig780@gmail.com</a></li>
+      <li>هاتف:<a href="mailto:yourmail@example.com">780690543</a></li>
+    </ul>
+    <small class="muted">بدعمك نحافظ على أسعار مناسبة وجودة عالية.</small>
+  </div>
+</section>
+
+  </main>  <footer class="footer container">
+    <div class="row">
+      <span>© <span id="year"></span> محمد Designs. جميع الحقوق محفوظة.</span>
+      <span class="legal">
+        <a href="#" onclick="toggleModal('privacy');return false;">الخصوصية</a> ·
+        <a href="#" onclick="toggleModal('terms');return false;">الشروط</a>
+      </span>
+    </div>
+  </footer>  <!-- نوافذ مبسطة للخصوصية والشروط -->  <div id="modal" style="position:fixed; inset:0; display:none; background:rgba(2,6,23,.6); place-items:center; padding:20px">
+    <div id="modalCard" class="card" style="max-width:720px; width:100%">
+      <div class="card-body" id="modalContent">
+        <!-- سيتم ملؤه عبر JS -->
+      </div>
+      <div style="display:flex; justify-content:flex-end; padding:0 16px 16px">
+        <a class="btn-ghost" href="#" onclick="closeModal();return false;">إغلاق</a>
+      </div>
+    </div>
+  </div>  <script>
+    // سنة الحقوق
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    
+    const ADSTERRA_DIRECT_LINK = "https://www.profitableratecpm.com/emfhn007m?key=4a55a935f9df0ce1e060ade56cf1d6e0"; 
+    const supportA = document.getElementById('supportLink');
+    if(ADSTERRA_DIRECT_LINK && ADSTERRA_DIRECT_LINK.startsWith('http')){
+      supportA.href = ADSTERRA_DIRECT_LINK;
+    } else {
+      // إن لم تضع رابطًا، نخفي زر الدعم
+      supportA.style.display = 'none';
+    }
+
+    // نوافذ الشروط والخصوصية البسيطة
+    const templates = {
+      privacy:`<h3>سياسة الخصوصية</h3>
+      <p class='muted'>لا نقوم بجمع بيانات شخصية دون موافقتك. قد نستخدم رابط دعم خارجي (Adsterra) اختياريًا. بالنقر عليه، قد تجمع الجهة الخارجية بعض بيانات الاستخدام وفق سياساتها.</p>
+      <p class='muted'>للاستفسار راسلنا عبر البريد الظاهر في صفحة التواصل.</p>`,
+      terms:`<h3>الشروط والأحكام</h3>
+      <p class='muted'>شراء أي قالب يشمل تخصيصًا أساسيًا كما هو موضح. يمنع إعادة البيع دون إذن كتابي. الروابط الإعلانية إن وُجدت اختيارية وغير مُلزمة.</p>`
+    };
+    function toggleModal(which){
+      document.getElementById('modalContent').innerHTML = templates[which] || '';
+      document.getElementById('modal').style.display = 'grid';
+    }
+    function closeModal(){ document.getElementById('modal').style.display = 'none'; }
+  </script></body>
+</html>
